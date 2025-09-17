@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale-1.0">
+    <title>Unique Dirtworks - Premium Final Grading Services in Canada</title>
+    <meta name="description" content="Unique Dirtworks offers professional final grading, site preparation, and land clearing services across Canada. Get a flawless foundation for your construction project.">
+    
+    <link rel="icon" href="https://storage.googleapis.com/gemini-prod/v1/baf013912aa94d158861ea0ae241f218/1000000193.png" type="image/png"> 
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Black */
+        }
+        .hero-bg {
+            /* --- UPDATED: New high-quality background image --- */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1593337953681-425439a37953?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .cta-button {
+            transition: all 0.3s ease-in-out;
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(217, 119, 6, 0.2), 0 4px 6px -2px rgba(217, 119, 6, 0.1);
+        }
+        .gallery-image {
+            transition: transform 0.3s ease-in-out, filter 0.3s ease-in-out;
+            filter: grayscale(50%);
+        }
+        .gallery-image:hover {
+            transform: scale(1.05);
+            filter: grayscale(0%);
+        }
+        .gold-text {
+            color: #D97706; /* amber-600 - A richer gold */
+        }
+        .gold-bg {
+            background-color: #D97706; /* amber-600 */
+        }
+        .gold-bg-hover:hover {
+            background-color: #B45309; /* amber-700 */
+        }
+        .gold-ring-focus:focus {
+            --tw-ring-color: #D97706;
+        }
+        .border-gold {
+            border-color: #D97706;
+        }
+    </style>
+</head>
+<body class="text-gray-300"> 
+
+    <header id="home" class="bg-black/80 backdrop-blur-lg fixed top-0 left-0 right-0 z-50 shadow-md shadow-gray-900">
+        <div class="container mx-auto px-6 py-2">
+            <div class="flex items-center justify-between">
+                <a href="#home" class="text-2xl font-bold text-white">
+                    <img src="https://storage.googleapis.com/gemini-prod/v1/baf013912aa94d158861ea0ae241f218/1000000193.png" alt="Unique Dirtworks Logo" class="h-14 w-auto">
+                </a>
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#services" class="text-gray-300 hover:gold-text transition duration-300">Services</a>
+                    <a href="#about" class="text-gray-300 hover:gold-text transition duration-300">About Us</a>
+                    <a href="#work" class="text-gray-300 hover:gold-text transition duration-300">Our Work</a>
+                    <a href="#testimonials" class="text-gray-300 hover:gold-text transition duration-300">Testimonials</a>
+                    <a href="#contact" class="text-gray-300 hover:gold-text transition duration-300">Contact</a>
+                </nav>
+                <a href="#contact" class="hidden md:inline-block gold-bg text-white font-semibold px-5 py-2 rounded-lg cta-button gold-bg-hover">
+                    Get a Free Quote
+                </a>
+                <button id="mobile-menu-button" class="md:hidden text-white">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-black border-t border-gray-800">
+            <a href="#services" class="block py-3 px-6 text-gray-300 hover:bg-gray-900 hover:gold-text">Services</a>
+            <a href="#about" class="block py-3 px-6 text-gray-300 hover:bg-gray-900 hover:gold-text">About Us</a>
+            <a href="#work" class="block py-3 px-6 text-gray-300 hover:bg-gray-900 hover:gold-text">Our Work</a>
+            <a href="#testimonials" class="block py-3 px-6 text-gray-300 hover:bg-gray-900 hover:gold-text">Testimonials</a>
+            <a href="#contact" class="block py-3 px-6 text-gray-300 hover:bg-gray-900 hover:gold-text">Contact</a>
+            <div class="p-4">
+                <a href="#contact" class="block text-center w-full gold-bg text-white font-semibold px-5 py-3 rounded-lg cta-button gold-bg-hover">
+                    Get a Free Quote
+                </a>
+            </div>
+        </div>
+    </header> 
+
+    <section class="hero-bg text-white pt-32 pb-20 md:pt-48 md:pb-32">
+        <div class="container mx-auto px-6 text-center">
+            <img src="https://storage.googleapis.com/gemini-prod/v1/baf013912aa94d158861ea0ae241f218/1000000193.png" alt="Unique Dirtworks Logo" class="h-24 w-auto mx-auto mb-6">
+            <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">Engineered Groundwork, Exceptional Results.</h1>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-300">
+                Unique Dirtworks delivers precision, reliability, and excellence for residential and commercial projects in Leduc and surrounding areas. Your project's perfect start is our commitment.
+            </p>
+            <a href="#contact" class="gold-bg text-white font-bold py-4 px-8 rounded-lg text-lg cta-button gold-bg-hover">
+                Request Your Estimate Today
+            </a>
+        </div>
+    </section> 
+
+    <main> 
+
+        <section id="services" class="py-20 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Our Specialized Services</h2>
+                    <p class="mt-4 text-lg max-w-2xl mx-auto text-gray-400">From small residential lots to large commercial sites, we bring the right equipment and expertise.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-gold transition-colors duration-300">
+                        <div class="bg-amber-600/10 text-amber-500 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Residential Final Grading</h3>
+                        <p class="text-gray-400">Perfecting the slope for proper drainage and a beautiful, ready-to-landscape yard around your new home.</p>
+                    </div>
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-gold transition-colors duration-300">
+                        <div class="bg-amber-600/10 text-amber-500 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Commercial Lot Preparation</h3>
+                        <p class="text-gray-400">Comprehensive site prep for commercial buildings and parking lots, ensuring a stable and compliant base.</p>
+                    </div>
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-gold transition-colors duration-300">
+                        <div class="bg-amber-600/10 text-amber-500 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Sod & Ground Cover Installation</h3>
+                        <p class="text-gray-400">Complete your project with high-quality sod or ground cover for an instant, beautiful landscape. Professionally laid for optimal growth.</p>
+                    </div>
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-gold transition-colors duration-300">
+                        <div class="bg-amber-600/10 text-amber-500 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Final Grade Certificate</h3>
+                        <p class="text-gray-400">Ensure compliance with a certificate provided by a registered Alberta Land Surveyor.</p>
+                    </div>
+                    <div class="bg-gray-900 p-8 rounded-xl border border-gray-800 hover:border-gold transition-colors duration-300">
+                        <div class="bg-amber-600/10 text-amber-500 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9V3m0 9a9 9 0 00-9-9" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Trees & Shrub Installation</h3>
+                        <p class="text-gray-400">Enhance your property with professionally selected and planted trees and shrubs for lasting beauty and value.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 max-w-4xl">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Why We Master the Grade</h2>
+                    <p class="mt-4 text-lg max-w-3xl mx-auto text-gray-400">"Jack of all trades, master of none" isn't our philosophy.</p>
+                </div>
+                <div class="text-left">
+                    <p class="text-gray-300 text-lg mb-6">
+                        In an industry with countless services, we made a strategic choice: to become unrivaled experts in final grading. Instead of stretching ourselves thin as a full-blown landscaping company, we chose to master the crucial, foundational art of the perfect grade.
+                    </p>
+                    <p class="text-gray-300 text-lg">
+                        This focus allows us to simplify and streamline our process, investing in the best specialized equipment and training. The result? A highly efficient, cost-effective service that delivers superior quality without the overhead of a larger, less-focused company. We provide the perfect canvas, ensuring your landscaping, hardscaping, or construction has the stable and reliable foundation it deserves.
+                    </p>
+                </div>
+            </div>
+        </section> 
+
+        <section id="work" class="py-20 bg-black">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Our Work</h2>
+                    <p class="mt-4 text-lg max-w-2xl mx-auto text-gray-400">Precision in every project. See the quality we deliver.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1621234381239-5e7140343275?q=80&w=600&auto=format&fit=crop" alt="Residential final grading project" class="w-full h-full object-cover gallery-image">
+                        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-colors duration-300 flex items-end p-4">
+                            <h3 class="text-white font-semibold text-lg">New Home Final Grading</h3>
+                        </div>
+                    </div>
+                     <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1522203248882-6c4c5c2a59a7?q=80&w=600&auto=format&fit=crop" alt="Commercial site preparation" class="w-full h-full object-cover gallery-image">
+                        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-colors duration-300 flex items-end p-4">
+                            <h3 class="text-white font-semibold text-lg">Commercial Lot Preparation</h3>
+                        </div>
+                    </div>
+                    <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1599421493393-e4bee40f47b2?q=80&w=600&auto=format&fit=crop" alt="Sod installation prep" class="w-full h-full object-cover gallery-image">
+                        <div class="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-colors duration-300 flex items-end p-4">
+                            <h3 class="text-white font-semibold text-lg">Sod-Ready Surface</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="testimonials" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Trusted by Your Neighbours</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-black p-8 rounded-xl border border-gray-800">
+                        <p class="text-gray-400 mb-4">"Unique Dirtworks completely transformed our new build lot. The drainage is perfect, and the yard was ready for landscaping right away. Professional and efficient service."</p>
+                        <p class="font-bold text-white">- John S., Devon</p>
+                    </div>
+                    <div class="bg-black p-8 rounded-xl border border-gray-800">
+                        <p class="text-gray-400 mb-4">"For our commercial site, we needed a team that was reliable and precise. Unique Dirtworks delivered on all fronts. Highly recommend for any site preparation work."</p>
+                        <p class="font-bold text-white">- Sarah L., Calmar</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="py-20 bg-black">
+            <div class="container mx-auto px-6 text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Start?</h2>
+                    <p class="text-lg text-gray-400 max-w-2xl mx-auto mb-8">Contact us today for a free, no-obligation quote. Let's lay the perfect groundwork for your project.</p>
+                    <div class="flex flex-col md:flex-row items-center justify-center gap-8">
+                        <div class="text-lg">
+                            <p class="font-semibold text-white">Email Us</p>
+                            <a href="mailto:uniquedirtworks@gmail.com" class="gold-text hover:underline">uniquedirtworks@gmail.com</a>
+                        </div>
+                        <div class="text-lg">
+                            <p class="font-semibold text-white">Call Us</p>
+                            <a href="tel:7809020477" class="gold-text hover:underline">780-902-0477</a>
+                        </div>
+                    </div>
+            </div>
+        </section> 
+
+    </main>
+    
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <p>&copy; <span id="copyright-year"></span> Unique Dirtworks. All Rights Reserved.</p>
+             <p class="text-sm mt-2">Serving Leduc, Devon, Calmar, and surrounding areas.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        }); 
+
+        // Close mobile menu when a link is clicked
+        const mobileMenuLinks = mobileMenu.getElementsByTagName('a');
+        for (let link of mobileMenuLinks) {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        }
+
+        // --- ADDED: Set current year in footer ---
+        const copyrightYearSpan = document.getElementById('copyright-year');
+        if (copyrightYearSpan) {
+            copyrightYearSpan.textContent = new Date().getFullYear();
+        }
+    </script> 
+
+</body>
+</html>
